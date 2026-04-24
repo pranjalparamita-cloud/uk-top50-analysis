@@ -1,0 +1,9 @@
+uk_top50_analysis/
+├── .python-version    ← CREATE THIS NEW FILE
+├── .gitignore
+├── README.md
+├── analysis.py
+├── app.py
+├── requirements.txt
+└── data/
+    └── uk_top50.csv
